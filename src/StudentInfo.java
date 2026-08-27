@@ -3,6 +3,14 @@
 public class StudentInfo {
     // Every java project will have only a and single main method
     // Method = grouping of relevant code
+
+    // Declare Attributes
+
+    String FN;
+    String LN;
+    int ID;
+    double CGP;
+
     public static void main(String[] args) {
         System.out.println("Hello Java!");
     }
